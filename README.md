@@ -1,4 +1,4 @@
-# Winfree oscillators on ER networks (SRS)
+# Winfree oscillators on ER networks
 
 Winfree model on ER random graphs. The current five-state classifier is
 Classifier v2.0.0 in `stage2_classifier/classifier_v2/`. It is Classifier
